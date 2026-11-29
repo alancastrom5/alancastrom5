@@ -1,70 +1,105 @@
-<h1 align="center">Olá, eu sou o Alan 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Desenvolvedor Full Stack</strong> · Barueri, SP · Brasil
-</p>
+<img src="./assets/banner.svg" alt="Alan Castro, Desenvolvedor Full Stack" width="100%"/>
 
-<p align="center">
-  Construo aplicações web de ponta a ponta, do front em React e Next.js ao back em Node.js e PostgreSQL, com foco em código limpo, automação e entregas que funcionam em produção.
-</p>
+<br/>
 
----
+![Seguidores](https://img.shields.io/github/followers/alancastrom5?style=for-the-badge&logo=github&labelColor=0b0f1a&color=8b5cf6)
+![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-33-22d3ee?style=for-the-badge&logo=github&labelColor=0b0f1a)
+![Local](https://img.shields.io/badge/Barueri-SP-ec4899?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0b0f1a)
 
-## Sobre mim
+</div>
 
-- 💻 Full Stack desde 2022
-- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas, UNINOVE (2023)
-- ⚙️ Gosto de automatizar o que é repetitivo: deploys, backups e rotinas do dia a dia
-- 🧱 Prefiro soluções simples, bem organizadas e fáceis de manter
+<br/>
 
-## Stack
+## ✨ Quem sou eu
 
-**Linguagens**
+Desenvolvo aplicações web **de ponta a ponta**: do front em **React e Next.js** ao back em **Node.js e PostgreSQL**, passando por deploy, automação e infraestrutura. Gosto de código limpo, de soluções simples e de entregar sistemas que continuam funcionando depois do lançamento.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+|  |  |
+|---|---|
+| 💻 **Atuação** | Desenvolvedor Full Stack desde 2022 |
+| 🎓 **Formação** | Tecnólogo em Análise e Desenvolvimento de Sistemas, UNINOVE (2023) |
+| 🧱 **Foco** | Sistemas web, APIs, bancos de dados e DevOps |
+| ⚙️ **Gosto de** | Automatizar deploys, backups e tudo que é repetitivo |
+| 📍 **Local** | Barueri, SP, Brasil |
 
-**Front-end**
+<br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Remix](https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+## 🛠️ Stack
 
-**Back-end**
+<div align="center">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,remix,nodejs,php,laravel,py,cs&theme=dark" alt="Linguagens e frameworks"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=tailwind,postgres,mysql,mongodb,sqlite,firebase&theme=dark" alt="Estilo e bancos de dados"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,nginx,linux,githubactions,git&theme=dark" alt="Cloud e DevOps"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=figma,vscode,github&theme=dark" alt="Ferramentas"/>
 
-**Bancos de dados**
+</div>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<br/>
 
-**Cloud e DevOps**
+## 🔭 Em foco agora
 
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+- Construindo sistemas de **agendamento e gestão** com Next.js, PostgreSQL e autenticação com papéis de acesso
+- Montando **pipelines de deploy** com GitHub Actions
+- Aprofundando **arquitetura de sistemas, DevOps e automação**
 
----
+<br/>
+
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<a href="https://github.com/alancastrom5">
+  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=alancastrom5&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0b0f1a&title_color=8b5cf6&icon_color=22d3ee&text_color=cbd5e1&count_private=true"/>
+</a>
+<a href="https://github.com/alancastrom5">
+  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alancastrom5&layout=compact&hide_border=true&theme=tokyonight&bg_color=0b0f1a&title_color=8b5cf6&text_color=cbd5e1"/>
+</a>
+
+<br/>
+
+<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=alancastrom5&theme=tokyonight&hide_border=true&background=0b0f1a&ring=8b5cf6&fire=22d3ee&currStreakLabel=cbd5e1"/>
+
+<br/><br/>
+
+<img alt="Gráfico de atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=alancastrom5&bg_color=0b0f1a&color=cbd5e1&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true"/>
+
+</div>
+
+<br/>
+
+## 🐍 Contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alancastrom5/alancastrom5/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alancastrom5/alancastrom5/output/github-snake.svg"/>
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/alancastrom5/alancastrom5/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+<br/>
 
 <!--
-Para completar depois (descomente e ajuste):
+## 📫 Contato  (descomente e preencha)
 
-## Contato
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
+
+</div>
 -->
 
-<p align="center">
-  Obrigado por passar por aqui. Se quiser trocar uma ideia sobre código, abra uma issue ou me chame. 🚀
-</p>
+<div align="center">
+
+<sub>Feito com ☕ e muito código.</sub>
+
+</div>
