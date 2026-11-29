@@ -44,8 +44,7 @@ Desenvolvo aplicações web **de ponta a ponta**: do front em **React e Next.js*
 
 ## 🔭 Em foco agora
 
-- Construindo sistemas de **agendamento e gestão** com Next.js, PostgreSQL e autenticação com papéis de acesso
-- Montando **pipelines de deploy** com GitHub Actions
+
 - Aprofundando **arquitetura de sistemas, DevOps e automação**
 
 <br/>
